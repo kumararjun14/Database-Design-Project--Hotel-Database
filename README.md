@@ -12,6 +12,7 @@ The original website displayed fixed room counts. The integrated application che
 | Faheem Iman Mohammad | SQL queries and query presentation |
 
 Features
+
 Guests and registered users
 - Browse room types, amenities, images, and hotel information.
 - View availability for selected check-in and check-out dates.
