@@ -22,7 +22,7 @@ Guests and registered users
 - View linked reservations in My stays.
 - Edit or cancel an authorized reservation.
 
-- Administrators
+Administrators
 - Search reservations by guest name, confirmation number, check-in date, or check-out date.
 - Modify and cancel reservations.
 - Create a personal booking or choose to book for a guest.
