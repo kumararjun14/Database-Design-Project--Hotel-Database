@@ -35,4 +35,6 @@ Administrators
 - Interface: HTML, CSS, JavaScript
 - Database: Oracle support through python-oracledb; SQLite for the local and Railway classroom demo
 - Hosting: Railway with Gunicorn
-The SQL schema targets Oracle. The database setup code adapts supported schema statements for the SQLite demo. The Railway classroom configuration uses SQLite on a persistent volume; hosting the website on Railway does not mean it is connected to the university Oracle server.
+The SQL schema uses Oracle. The database setup code adapts supports schema statements for the SQLite demo.
+
+
