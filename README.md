@@ -11,7 +11,7 @@ The original website displayed fixed room counts. The integrated application che
 | Vu My H Tran | Entity–relationship diagrams and relational schema |
 | Faheem Iman Mohammad | SQL queries and query presentation |
 
-Features
+**Features**
 
 Guests and registered users
 - Browse room types, amenities, images, and hotel information.
