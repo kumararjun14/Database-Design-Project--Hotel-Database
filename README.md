@@ -30,11 +30,47 @@ Administrators
 - Update individual rooms to Available, Dirty, or Out of Service.
 - Review contact messages.
 
-**Technologies and database support**
-- Application: Python, Flask, Jinja templates
-- Interface: HTML, CSS, JavaScript
-- Database: Oracle support through python-oracledb; SQLite for the local and Railway classroom demo
-- Hosting: Railway with Gunicorn
-The SQL schema uses Oracle. The database setup code adapts supports schema statements for the SQLite demo.
+## Technologies and Database Support
+
+- **Application:** Python, Flask, and Jinja templates
+- **Interface:** HTML, CSS, and JavaScript
+- **Database:** Oracle support through `python-oracledb`; SQLite for the local and Railway classroom demonstration
+- **Hosting:** Railway with Gunicorn
+
+The SQL schema is written for Oracle. The database setup code adapts supported schema statements for the SQLite demonstration.
+
+## Database Design
+
+The database organizes users, rooms, room types, bookings, and receipts into related tables. Primary keys identify records, while foreign keys maintain relationships between them.
+
+The ER diagram and relational schema document these relationships. Database constraints help enforce valid dates, positive guest counts, and unique reservation confirmation numbers.
+
+## SQL Operations
+
+The queries in `HotelQueries.sql` support the main reservation operations:
+
+- Find available rooms for a selected date range.
+- Retrieve customer and reservation information.
+- Create a reservation and assign an available room.
+- Search reservations by customer name or confirmation number.
+- Check availability when modifying an existing reservation.
+- Update reservation details.
+- Cancel a reservation while preserving its record.
+
+These operations were adapted into the Python application to connect the database queries with the website.
+
+## Availability and Reservation Logic
+
+Room availability is calculated using the requested check-in and check-out dates. Rooms with overlapping confirmed reservations are excluded from the available inventory.
+
+Modifying a reservation checks the new selection without treating the original booking as a conflict with itself. Cancelling a reservation changes its status, allowing the room to become available again for those dates.
+
+Room capacity is checked separately from availability so that changing the guest count does not change the physical room inventory.
+
+## Project Scope
+
+This project was developed for CMPSC 430 to demonstrate relational database design, SQL queries, and application integration.
+
+The website is a classroom demonstration and does not process real payments. The hosted demonstration may be taken offline after grading.
 
 
