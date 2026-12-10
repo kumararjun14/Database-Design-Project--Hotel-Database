@@ -5,6 +5,8 @@ A hotel reservation website based on Sleep Inn & Suites Harrisburg- Hershey Nort
 
 The original website displayed fixed room counts. The integrated application checks stored reservations for the requested dates, assigns a physical room, and updates availability when a reservation is created, edited, or cancelled. 
 
+Hotel Website: https://hotel-website-production-68e26de7.up.railway.app/
+
 | Member | Main project responsibilities |
 | --- | --- |
 | Arjun Kumar | Python/database integration, deployment|
@@ -70,6 +72,7 @@ Room capacity is checked separately from availability so that changing the guest
 ## Project Scope
 
 This project was developed for CMPSC 430 to demonstrate relational database design, SQL queries, and application integration.
+
 
 The website is a classroom demonstration and does not process real payments. The hosted demonstration may be taken offline after grading.
 
